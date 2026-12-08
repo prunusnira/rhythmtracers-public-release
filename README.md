@@ -2,10 +2,10 @@
 
 ## 최신버전
 
-![Version](https://img.shields.io/badge/RhythmTracers-v0.1.18.00-brightgreen.svg)
-![Publish](https://img.shields.io/badge/Published_at-2026-12-03T07:25:30Z-blue.svg)
+![Version](https://img.shields.io/badge/RhythmTracers-v0.1.19.00-brightgreen.svg)
+![Publish](https://img.shields.io/badge/Published_at-2026-12-08T02:10:11Z-blue.svg)
 
-https://github.com/prunusnira/rhythmtracers-public-release/releases/tag/0.1.18.00
+https://github.com/prunusnira/rhythmtracers-public-release/releases/tag/0.1.19.00
 
 ## Rhythm Tracers에 대해
 
@@ -38,17 +38,29 @@ https://prunusnira.notion.site/Rhythm-Tracers-34216cef3d1647a58af6350509dfd9cc
 
 ## 변경사항
 
-- 코스모드 개별 스테이지 클리어 리절트가 일반 리절트에 하드클리어로 등록되지 않도록 수정
-- 코스모드 클리어 시 하드클리어로 표기되는 항목을 클리어로 수정 (EX 게이지로 클리어시에는 그대로 표기)
-- 곡 선택 직후 로딩 레이어 추가
-- 게임 시작 전 3초의 유예를 주고 셔터 변경이 가능하도록 기능 추가
-  - 3초 이내에 셔터 조정 시 해당 시간만큼 대기 시간이 멈춤
-  - 네트워크 플레이 시 두 플레이어 모두 3초의 시간이 소요되어야 게임이 시작됨
-- 1/2배, 2배 배속 조절기능 추가
-  - 플레이 도중 단축키 변경
-  - 1: 셔터 조작 가능 모드, 1이 눌러진 상태에서도 플레이와 배속조절 가능
-  - 2/3: 배속 10 단위 조정
-  - 4/5: 배속 1/2배, 2배 조정
-- 각 모드, 리절트 등의 배경에 동영상 배경 추가
+### 인디케이터
+
+- 인디케이터 개선: 플레이 옵션에서 인디케이터 타입을 선택할 수 있게 개선되었습니다
+- 판정타입: PERFECT, GREAT, GOOD 중 하나를 골라 해당 범위 이내로 인디케이터가 표시됩니다 (기본값 GOOD)
+- ms 타입: 지정한 밀리세컨드 이내로 인디케이터가 표시됩니다 (21~200 ms 사이로 지정, 기본값 120)
+- 기본 인디케이터 설정은 판정 - GOOD 입니다
+- 인디케이터 디자인을 변경하여 플레이 도중 방해가 덜 되도록 개선했습니다
+
+### 셔터
+
+- 기존 셔터 디자인을 삭제하고 3종의 셔터 디자인을 추가했습니다
+- 셔터 이동 키를 꾹 누르고 있으면 셔터 변경 속도가 달라집니다
+- 0.5초 이상: 2배
+- 3초 이상: 4배
+- 세밀하게 조절하고 싶으면 톡톡 눌러주시면 됩니다
+
+### MusicSelect 버그 수정
+
+- All BMS에 진입하기 전에 일부 곡 목록이 보이는 문제를 수정했습니다
+
+### MusicSelect 곡 목록 표시 설정 추가
+
+- 시스템 옵션 > 일반 탭에서 패턴 목록을 표시할 때 폴더 단위로 표시할지, 아니면 이전과 같이 개별 패턴마다 표시할지 지정할 수 있습니다
+- 일부 필터는 개별패턴 표시에서만 작동합니다
 
 ---
