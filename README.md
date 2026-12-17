@@ -2,10 +2,10 @@
 
 ## 최신버전
 
-![Version](https://img.shields.io/badge/RhythmTracers-v0.1.19.00-brightgreen.svg)
-![Publish](https://img.shields.io/badge/Published_at-2026-12-08T02:10:11Z-blue.svg)
+![Version](https://img.shields.io/badge/RhythmTracers-v0.2.00.00-brightgreen.svg)
+![Publish](https://img.shields.io/badge/Published_at-2026-12-17T03:06:58Z-blue.svg)
 
-https://github.com/prunusnira/rhythmtracers-public-release/releases/tag/0.1.19.00
+https://github.com/prunusnira/rhythmtracers-public-release/releases/tag/0.2.00.00
 
 ## Rhythm Tracers에 대해
 
@@ -38,29 +38,23 @@ https://prunusnira.notion.site/Rhythm-Tracers-34216cef3d1647a58af6350509dfd9cc
 
 ## 변경사항
 
-### 인디케이터
+### 네트워크 모드 추가
 
-- 인디케이터 개선: 플레이 옵션에서 인디케이터 타입을 선택할 수 있게 개선되었습니다
-- 판정타입: PERFECT, GREAT, GOOD 중 하나를 골라 해당 범위 이내로 인디케이터가 표시됩니다 (기본값 GOOD)
-- ms 타입: 지정한 밀리세컨드 이내로 인디케이터가 표시됩니다 (21~200 ms 사이로 지정, 기본값 120)
-- 기본 인디케이터 설정은 판정 - GOOD 입니다
-- 인디케이터 디자인을 변경하여 플레이 도중 방해가 덜 되도록 개선했습니다
+- 기존 PLAY MODE의 이름을 SINGLE PLAY로 변경
+- 새롭게 MULTI PLAY 모드를 추가
+- SINGLE PLAY에서는 네트워크 관련 메뉴 선택이 불가능하도록 변경되었습니다
 
-### 셔터
+### 네트워크 모드 동작
 
-- 기존 셔터 디자인을 삭제하고 3종의 셔터 디자인을 추가했습니다
-- 셔터 이동 키를 꾹 누르고 있으면 셔터 변경 속도가 달라집니다
-- 0.5초 이상: 2배
-- 3초 이상: 4배
-- 세밀하게 조절하고 싶으면 톡톡 눌러주시면 됩니다
+- 기존의 1:1 대전만 지원하던 방식을 최대 8인 대전이 가능하도록 변경했습니다
+- 호스트는 플레이어/관전자를 자신 포함하여 최대 8명까지 받을 수 있는 방을 만들 수 있습니다
+- 플레이어는 최소 2명에서 최대 8명까지 설정할 수 있습니다
+- 플레이어가 2명이라면 1:1 화면에서 플레이가 진행되며, 3명 이상의 플레이어가 존재하면 전용 멀티플레이 화면에서 진행됩니다
+- 호스트와 별개로 방장 개념이 존재하여 방장이 원하는 곡과 모드를 선택하고 다른 플레이어의 준비 상태가 확인되면 게임을 진행합니다
+- 이 때 관전자는 준비 설정이 필요하지 않습니다
+- 방장을 다른 사람에게 이관하더라도 호스트 기능은 유지되며, 호스트의 연결이 종료되면 방의 모든 플레이어의 접속이 종료되어 모드 선택 화면으로 이동합니다
 
-### MusicSelect 버그 수정
 
-- All BMS에 진입하기 전에 일부 곡 목록이 보이는 문제를 수정했습니다
-
-### MusicSelect 곡 목록 표시 설정 추가
-
-- 시스템 옵션 > 일반 탭에서 패턴 목록을 표시할 때 폴더 단위로 표시할지, 아니면 이전과 같이 개별 패턴마다 표시할지 지정할 수 있습니다
-- 일부 필터는 개별패턴 표시에서만 작동합니다
+!! 중요: 네트워크 모드는 BETA 입니다
 
 ---
