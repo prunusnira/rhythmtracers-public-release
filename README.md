@@ -2,10 +2,10 @@
 
 ## 최신버전
 
-![Version](https://img.shields.io/badge/RhythmTracers-v0.2.00.00-brightgreen.svg)
-![Publish](https://img.shields.io/badge/Published_at-2026-12-17T03:06:58Z-blue.svg)
+![Version](https://img.shields.io/badge/RhythmTracers-v0.2.01.00-brightgreen.svg)
+![Publish](https://img.shields.io/badge/Published_at-2026-12-24T01:23:58Z-blue.svg)
 
-https://github.com/prunusnira/rhythmtracers-public-release/releases/tag/0.2.00.00
+https://github.com/prunusnira/rhythmtracers-public-release/releases/tag/0.2.01.00
 
 ## Rhythm Tracers에 대해
 
@@ -38,23 +38,8 @@ https://prunusnira.notion.site/Rhythm-Tracers-34216cef3d1647a58af6350509dfd9cc
 
 ## 변경사항
 
-### 네트워크 모드 추가
-
-- 기존 PLAY MODE의 이름을 SINGLE PLAY로 변경
-- 새롭게 MULTI PLAY 모드를 추가
-- SINGLE PLAY에서는 네트워크 관련 메뉴 선택이 불가능하도록 변경되었습니다
-
-### 네트워크 모드 동작
-
-- 기존의 1:1 대전만 지원하던 방식을 최대 8인 대전이 가능하도록 변경했습니다
-- 호스트는 플레이어/관전자를 자신 포함하여 최대 8명까지 받을 수 있는 방을 만들 수 있습니다
-- 플레이어는 최소 2명에서 최대 8명까지 설정할 수 있습니다
-- 플레이어가 2명이라면 1:1 화면에서 플레이가 진행되며, 3명 이상의 플레이어가 존재하면 전용 멀티플레이 화면에서 진행됩니다
-- 호스트와 별개로 방장 개념이 존재하여 방장이 원하는 곡과 모드를 선택하고 다른 플레이어의 준비 상태가 확인되면 게임을 진행합니다
-- 이 때 관전자는 준비 설정이 필요하지 않습니다
-- 방장을 다른 사람에게 이관하더라도 호스트 기능은 유지되며, 호스트의 연결이 종료되면 방의 모든 플레이어의 접속이 종료되어 모드 선택 화면으로 이동합니다
-
-
-!! 중요: 네트워크 모드는 BETA 입니다
+- 모드 선택에서 게임 종료 다이얼로그가 정상 동작하지 않는 문제를 수정했습니다
+- 게임을 최초로 시작한 이후로 언어 설정을 변경한 적이 없다면 OS의 언어 설정을 따라가도록 언어 설정이 자동으로 변경됩니다
+  - 이미 언어설정을 바꾼적이 있다면 적용되지 않습니다
 
 ---
